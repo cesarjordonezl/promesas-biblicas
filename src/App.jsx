@@ -25,9 +25,11 @@ function App() {
 
 <Quote phrase= {quote} />
 
-<BtnQuote phrases={phrases} 
-setQuote={setQuote} 
-setNumberBg={setNumberBg} 
+<BtnQuote 
+  phrases={phrases}
+  quote={quote}
+  setQuote={setQuote}
+  setNumberBg={setNumberBg}
 />
   </div>
   )

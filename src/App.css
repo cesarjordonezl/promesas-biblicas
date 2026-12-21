@@ -1,40 +1,129 @@
-.container{
+.container {
     min-height: 100vh;
     background-position: center center;
     background-size: cover;
+    background-repeat: no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    gap: 2em;
+    gap: 1.8em;
+    padding: 3em 1.5em;
+    box-sizing: border-box;
 }
 
-.container_title{
-    text-shadow: 0.15em 0.15em #1656634e ;
-    font-size: 2rem;
+.container_title {
+    color: #ffffff;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.7);
+    font-size: 2.3rem;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 1px;
+    margin: 0 0 0.3em;
 }
 
-.container_fhrase{
+.container_phrase {
     width: 100%;
     max-width: 30em;
-    background-color: rgba(159, 14, 14, 0.7);
-    padding: 1.5em 2em;
-    line-height: 1.4;
-    border-radius:1.7em;
-
+    background-color: rgba(35, 35, 35, 0.65);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 1.8em 2em;
+    line-height: 1.7;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 1.7em;
+    color: #ffffff;
+    text-align: center;
+    font-size: 1.35rem;
+    font-weight: 600;
+    text-shadow: 1px 2px 3px #000;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+    box-sizing: border-box;
+}
+.container_reference {
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    padding: 0.8em 1.4em;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 0.8em;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    text-shadow: 1px 2px 3px #000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
 }
 
-.container_btn{
-    padding: 0.8em 1.2em;
-    border-radius: 0.7em;
-    font-size: 1.2rem;
-    opacity: 0.5;
+.container_category {
+    color: white;
+    padding: 0.7em 1.3em;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 2em;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-align: center;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+.container_btn {
+    padding: 0.9em 1.5em;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 1em;
+    background-color: rgba(20, 70, 85, 0.85);
+    color: #ffffff;
+    font-size: 1.15rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
     cursor: pointer;
-    transition: all 200ms ease;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: all 250ms ease;
 }
 
-.container_btn :hover{
-    opacity: 1;
-    transform: scale(1.05);
-    box-shadow: 0 0 0.8em #0005;
+.container_btn:hover {
+    background-color: rgba(15, 95, 115, 0.95);
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+
+    .container {
+        gap: 1.3em;
+        padding: 2em 1em;
+    }
+
+    .container_title {
+        font-size: 1.8rem;
+    }
+
+    .container_phrase {
+        max-width: 100%;
+        padding: 1.3em 1.2em;
+        font-size: 1.1rem;
+        line-height: 1.6;
+    }
+
+    .container_reference {
+        font-size: 1.1rem;
+        padding: 0.7em 1em;
+    }
+
+    .container_category {
+        font-size: 0.8rem;
+        padding: 0.6em 1em;
+    }
+
+    .container_btn {
+        font-size: 1rem;
+        padding: 0.8em 1.2em;
+    }
 }
